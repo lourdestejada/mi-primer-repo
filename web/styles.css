@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body {
+    font-family: "roboto mono";
+}
+header{
+    background-color: rgb(15, 15, 15);
+    color:white;
+    padding: 10px;
+}
+.menu {
+    display: flex;
+}
+ul li{
+    margin: 20px;
+}
+li::marker{
+    color: black;
+}
+.content{
+    display: flex;
+    margin: 10px;
+}
+.titulo {
+    margin: 20px;
+}
+.tokio{
+    border: solid grey;
+    border-radius: 10px;
+}
+img, h3, p {
+    margin-left: 10px;
+}
+.elnido{
+    border: solid grey;
+    border-radius: 10px;
+}
+.tenerife{
+    border: solid grey;
+    border-radius: 10px;
+}

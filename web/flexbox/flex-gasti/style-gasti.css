@@ -1,0 +1,78 @@
+/* FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+/* FIN FONTS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "roboto mono";
+    background: #3F5EFB;
+background: radial-gradient(circle, rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+}
+
+.content-header {
+    display: flex;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+    height: 200px;
+    width: 960px;
+    margin-top: 10px;
+    color: white;
+}
+
+.content-header .title,
+img {
+    width: auto;
+    height: 100%;
+    margin-left: -27px;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+}
+
+.navBar {
+    display: flex;
+}
+
+.navBar li {
+    padding: 20px;
+    list-style: none;
+}
+
+/* STYLED LINKS*/
+
+.navBar li a {
+    color: white;
+    text-decoration: none;
+}
+
+.navBar li a:hover {
+    color: greenyellow;
+    font-size: 1.2em;
+
+}
+
+/* STYLED LINKS*/
+
+.content {
+    width: 960px;
+    margin: 10px auto;
+    border: 2px solid black;
+}
+.content h3{
+    color: white;
+    font-size: 2em;
+}
+.imgDesc{
+    display: flex;
+}
+.articleBox{
+    display: flex;
+}

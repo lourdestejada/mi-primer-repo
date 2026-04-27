@@ -1,0 +1,16 @@
+.content{
+    background-color: pink;
+    padding: 5px;
+    border: 1px solid black;
+    display: flex;
+}
+ul{
+    display: flex;
+    align-items: center;
+}
+li{
+    margin-left: 20px;
+}
+.logo{
+    border-radius: 10px;
+}
